@@ -28,9 +28,9 @@ GEM
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
-    redis (5.4.1)
-      redis-client (>= 0.22.0)
-    redis-client (0.25.3)
+    redis (6.1.1)
+      redis-client (= 0.31.0)
+    redis-client (0.31.0)
       connection_pool
     sinatra (4.2.2)
       logger (>= 1.6.0)
